@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme {
+  --font-Anek: "Anek Bangla", sans-serif;
+  --color-Primary : #0D1B2A ;
+  --color-white : #FFFFFF ;
+  --color-secondary : #1B263B;
+
+}
